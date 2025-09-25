@@ -1,0 +1,1 @@
+export function Contato(){ return <section className='p-10'>Contato</section> }

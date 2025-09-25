@@ -1,0 +1,1 @@
+export async function Feed() { return <section className='p-10'>Feed</section> }

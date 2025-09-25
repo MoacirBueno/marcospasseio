@@ -1,0 +1,2 @@
+import { pgTable, serial, text, timestamp } from 'drizzle-orm/pg-core';
+export const contatos = pgTable('contatos', { id: serial('id').primaryKey(), nome: text('nome').notNull(), email: text('email').notNull(), mensagem: text('mensagem').notNull(), createdAt: timestamp('created_at').defaultNow().notNull() });

@@ -1,0 +1,1 @@
+export function Slide(){ return <section className='h-[400px] bg-blue-500 text-white flex items-center justify-center'>Slide</section> }

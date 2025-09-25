@@ -1,0 +1,1 @@
+export default function Destinos() { return <div>Pontos Turísticos</div>; }
